@@ -2,7 +2,7 @@
 
 ## 1. System Block Diagram
 
-'''mermaid
+```mermaid
 flowchart TD
     A[Web Browser] <--> [wifi] B[Router]
     B <--> [wifi] C[Arduino UNO r4 wifi]
@@ -14,4 +14,4 @@ flowchart TD
     I[Battery and Power Regulation] --> C
     I --> D
     I --> E
-'''
+```
