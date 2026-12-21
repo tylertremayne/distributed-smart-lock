@@ -1,7 +1,7 @@
 # Distributed Smart Lock - System Requirements
 
 ## 1. Introduction
-This document establisheds the functional, performance, safety and security requirements for the Distributed Smart Lock system. Each requirement is assigned a unique identifier to faciltate traceability throughout the design, implementation, and verification processes.
+This document establisheds the functional, performance, and safety requirements for the Distributed Smart Lock system. Each requirement is assigned a unique identifier to faciltate traceability throughout the design, implementation, and verification processes.
 
 ## 2. Functional Requirements
 | ID | Requirement |
